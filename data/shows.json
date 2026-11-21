@@ -1,83 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "Grief Sucks: A One Man Show By KevOnStage",
-    "date": "2026-11-20",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Lordymama",
-    "date": "2026-11-20",
-    "url": "https://www.albertastreetpub.com/music/2026/11/20/lordymama",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Mandela & Friends",
-    "date": "2026-11-20",
-    "url": "https://www.albertastreetpub.com/music/2026/11/20/mandela-amp-friends",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Haley Johnsen",
-    "date": "2026-11-20",
-    "url": "https://www.crystalballroompdx.com/events/278001-haley-johnsen/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "RESCHEDULED TO 3/17/27 AT POLARIS HALL: Luke Kidgell",
-    "date": "2026-11-20",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Sallie Ford & the Sound Outside",
-    "date": "2026-11-20",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "The Teacher Show: Comedy from the Classroom (Night 1)",
-    "date": "2026-11-20",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: Gary Numan North American Fall Tour 2026",
-    "date": "2026-11-20",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Farnell Newton's The Soul of Jazz",
-    "date": "2026-11-20",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Tribute to Wilco, Neil Young, and Elliott Smith Featuring Wilclone, Mars FM, and Rose Parade",
-    "date": "2026-11-20",
-    "url": "https://www.showdownpdx.com/tm-event/tribute-to-wilco-neil-young-and-elliott-smith-featuring-wilclone-mars-fm-and-rose-parade/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "Growing Pains",
-    "date": "2026-11-20",
-    "url": "https://wonderballroom.com/event/growing-pains-2/wonder-ballroom/portland-oregon/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "Paula Poundstone",
     "date": "2026-11-21",
     "url": "https://aladdin-theater.com/",
@@ -232,7 +155,7 @@
   },
   {
     "venue": "Polaris Hall",
-    "title": "Babe Haven",
+    "title": "SOLD OUT: Babe Haven",
     "date": "2026-11-23",
     "url": "https://polarishall.com/",
     "time": ""
@@ -543,6 +466,13 @@
     "title": "Pink Martini",
     "date": "2026-11-30",
     "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Square Dancing / KARAOKE @ 9:30",
+    "date": "2026-11-30",
+    "url": "https://www.showdownpdx.com/tm-event/square-dancing-14/",
     "time": ""
   },
   {
@@ -966,6 +896,20 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
+    "date": "2026-12-10",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "The Duke Of Cello",
+    "date": "2026-12-10",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Live Wire with Luke Burbank",
     "date": "2026-12-10",
@@ -998,6 +942,20 @@
     "title": "TITS UP",
     "date": "2026-12-11",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Angine De Poitrine",
+    "date": "2026-12-11",
+    "url": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Mason Jennings",
+    "date": "2026-12-11",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1369,6 +1327,13 @@
     "title": "CLOSED ON NEW YEAR'S DAY",
     "date": "2027-01-01",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "The Disco Biscuits",
+    "date": "2027-01-02",
+    "url": "https://revolutionhall.com/",
     "time": ""
   },
   {
