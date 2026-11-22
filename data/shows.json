@@ -1,76 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "Paula Poundstone",
-    "date": "2026-11-21",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Chasing Cowboys",
-    "date": "2026-11-21",
-    "url": "https://www.albertastreetpub.com/music/2026/11/21/chasing-cowboys",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Drag Brunch Hosted by Nicoleonoscopi!",
-    "date": "2026-11-21",
-    "url": "https://www.albertastreetpub.com/music/2026/5/2/drag-brunch-hosted-by-nicoleonoscopi",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Goth Video Dance Night",
-    "date": "2026-11-21",
-    "url": "https://www.albertastreetpub.com/music/2026/3/21/video-goth-night",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "90's Dance Flashback",
-    "date": "2026-11-21",
-    "url": "https://www.crystalballroompdx.com/events/278430-90s-dance-flashback/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Bobby Short Shorts: An Evening of Grateful Dead Music",
-    "date": "2026-11-21",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "The Teacher Show: Comedy from the Classroom (Night 2)",
-    "date": "2026-11-21",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Phoebe Robinson: Feral & Fired Up!",
-    "date": "2026-11-21",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Kareem Kandi with Ali Jackson",
-    "date": "2026-11-21",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Todd Day Wait with Mac Cornish",
-    "date": "2026-11-21",
-    "url": "https://www.showdownpdx.com/tm-event/todd-day-wait-2/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "SOLD OUT: Haley Heynderickx w/ Chamberlain / Gonzalez",
     "date": "2026-11-22",
     "url": "https://aladdin-theater.com/",
@@ -494,6 +424,13 @@
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-12-01",
     "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Two-Step Tuesday with Countryside Ride and Dance Lessons with Robbie",
+    "date": "2026-12-01",
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-countryside-ride-and-dance-lessons-with-robbie-3/",
     "time": ""
   },
   {
@@ -952,6 +889,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
+    "date": "2026-12-11",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Polaris Hall",
     "title": "Mason Jennings",
     "date": "2026-12-11",
@@ -987,6 +931,13 @@
     "time": ""
   },
   {
+    "venue": "Polaris Hall",
+    "title": "Robber Robber",
+    "date": "2026-12-12",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "The Pineapple Thief",
     "date": "2026-12-12",
@@ -1012,6 +963,13 @@
     "title": "SUNDAY SESSIONS PRESENTS Madison Rose & Party After",
     "date": "2026-12-13",
     "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Young the Giant",
+    "date": "2026-12-13",
+    "url": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
     "time": ""
   },
   {
@@ -1347,6 +1305,20 @@
     "venue": "The 1905",
     "title": "Camille Tredoux",
     "date": "2027-01-03",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Join or Die: A Screening and Conversation About Democratic Participation",
+    "date": "2027-01-06",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Christopher Brown Quartet",
+    "date": "2027-01-06",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
