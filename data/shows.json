@@ -1,103 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "SOLD OUT: Haley Heynderickx w/ Chamberlain / Gonzalez",
-    "date": "2026-11-22",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Blue Schmoll",
-    "date": "2026-11-22",
-    "url": "https://www.albertastreetpub.com/music/2026/11/8/lukas-gienapp",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Sunday Session Presents Ms. Vee & A Badass Band Featuring Yella P",
-    "date": "2026-11-22",
-    "url": "https://www.albertastreetpub.com/music/2026/11/22/sunday-session-presents-ms-vee-amp-a-badass-band-featuring-yella-p",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Jack Bensinger",
-    "date": "2026-11-22",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Mx. Dahlia Belle: Affirmed (A Live Comedy Taping)",
-    "date": "2026-11-22",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "ERIC SKYE TRIO Plays Miles Davis featuring Tye North and Michah Kassell",
-    "date": "2026-11-22",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Chuck Israels Trio",
-    "date": "2026-11-22",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Casual Eddie",
-    "date": "2026-11-22",
-    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-5/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
-    "title": "Haley Heynderickx w/ Ryan Oxford and the La La's",
-    "date": "2026-11-23",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "date": "2026-11-23",
-    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Senses Fail",
-    "date": "2026-11-23",
-    "url": "https://www.crystalballroompdx.com/events/277292-senses-fail/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Local Love Letter #30: Victory Over The Sun",
-    "date": "2026-11-23",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "SOLD OUT: Babe Haven",
-    "date": "2026-11-23",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Square Dancing with Caller Tighe Hauze and Miss Praline's Whip Lodge Tenderstrokes / KARAOKE @ 9:30",
-    "date": "2026-11-23",
-    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-tighe-hauze-and-miss-pralines-whip-lodge-tenderstrokes/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-11-24",
@@ -459,6 +361,13 @@
     "title": "Christopher Brown Quartet",
     "date": "2026-12-02",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Madam Cooper's Country Cabaret",
+    "date": "2026-12-02",
+    "url": "https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-69/",
     "time": ""
   },
   {
@@ -931,6 +840,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+    "date": "2026-12-12",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Polaris Hall",
     "title": "Robber Robber",
     "date": "2026-12-12",
@@ -970,6 +886,13 @@
     "title": "Young the Giant",
     "date": "2026-12-13",
     "url": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "ML Johnson (Release Show)",
+    "date": "2026-12-13",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1239,6 +1162,13 @@
     "time": ""
   },
   {
+    "venue": "Show Bar",
+    "title": "Hear You Loud & Queer Holiday Comedy Show",
+    "date": "2026-12-30",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-30",
@@ -1319,6 +1249,20 @@
     "venue": "The 1905",
     "title": "Christopher Brown Quartet",
     "date": "2027-01-06",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Noah Simpson Quartet",
+    "date": "2027-01-07",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Cory Limuaco and Friends",
+    "date": "2027-01-08",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
