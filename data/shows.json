@@ -1,40 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-11-24",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Rosebolt",
-    "date": "2026-11-24",
-    "url": "https://www.albertastreetpub.com/music/2026/11/24/rosebolt",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Chorale For A Cause",
-    "date": "2026-11-24",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Portland School III",
-    "date": "2026-11-24",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-    "date": "2026-11-24",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-5/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "SOLD OUT: Emma Ruth Rundle - THESE KILLING TIMES",
     "date": "2026-11-25",
@@ -490,6 +455,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 1",
+    "date": "2026-12-04",
+    "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary/",
+    "time": ""
+  },
+  {
     "venue": "Wonder Ballroom",
     "title": "New Constellations: It Comes In Waves Tour",
     "date": "2026-12-04",
@@ -520,6 +492,13 @@
   {
     "venue": "Mississippi Studios",
     "title": "El Vez",
+    "date": "2026-12-05",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "School of Rock Portland - Fall 2026 Mid-Season Preview (FREE EVENT)",
     "date": "2026-12-05",
     "url": "https://mississippistudios.com/",
     "time": ""
@@ -959,6 +938,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "SOLD OUT: Swervedriver raise at 35",
+    "date": "2026-12-15",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Criminal\u00a0Presents: Don't Worry with Phoebe Judge",
     "date": "2026-12-15",
@@ -1306,6 +1292,20 @@
     "title": "Cory Limuaco and Friends",
     "date": "2027-01-08",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Sabroso",
+    "date": "2027-01-09",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Wonder Ballroom",
+    "title": "Earlybirds Club \u2013 Hip-Hop & R&B Night",
+    "date": "2027-01-09",
+    "url": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
     "time": ""
   }
 ]
