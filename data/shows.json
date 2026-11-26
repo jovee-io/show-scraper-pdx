@@ -1,69 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "SOLD OUT: Emma Ruth Rundle - THESE KILLING TIMES",
-    "date": "2026-11-25",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "PDX SMOKE Presents - Wednesday Night Social - Cigars, Dominos & Music",
-    "date": "2026-11-25",
-    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "The Pynnacles + Jewelry Exchange",
-    "date": "2026-11-25",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "MOVED TO ALADDIN THEATER: Emma Ruth Rundle - THESE KILLING TIMES",
-    "date": "2026-11-25",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Scott Bradlee\u2019s Postmodern Jukebox \u2013 The Future Is Vintage World Tour",
-    "date": "2026-11-25",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Greaterkind",
-    "date": "2026-11-25",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Intermediate Two-Step Lessons with Peggy and Dillon",
-    "date": "2026-11-25",
-    "url": "https://www.showdownpdx.com/tm-event/intermediate-two-step-lessons-with-peggy-and-dillon-19/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Whiskey Wednesday and Intermediate Two-Step Lessons with Brooklyn Del and the Revelators",
-    "date": "2026-11-25",
-    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-brooklyn-del-and-the-revelators/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "CLOSED FOR THE HOLIDAY",
-    "date": "2026-11-26",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "The Storm Large Holiday Ordeal (Night 1)",
     "date": "2026-11-27",
     "url": "https://aladdin-theater.com/",
@@ -518,6 +455,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Two Runner with Trinity Jane",
+    "date": "2026-12-05",
+    "url": "https://www.showdownpdx.com/tm-event/two-runner-2/",
+    "time": ""
+  },
+  {
     "venue": "Wonder Ballroom",
     "title": "feeble little horse \u2013 bitknot tour",
     "date": "2026-12-05",
@@ -592,6 +536,13 @@
     "title": "CLOSED FOR PRIVATE EVENT",
     "date": "2026-12-06",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Katy Sue & the Holiness and Nina Yates & the Heartaches",
+    "date": "2026-12-06",
+    "url": "https://www.showdownpdx.com/tm-event/katy-sue-the-holiness-and-nina-yates-the-heartaches/",
     "time": ""
   },
   {
@@ -973,6 +924,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "45th Parallel Holiday Variety Show II",
+    "date": "2026-12-16",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "Farnell Newton's The Soul of Jazz",
     "date": "2026-12-16",
@@ -991,6 +949,13 @@
     "title": "FESTIVALE COOL NUTZ - NIGHT TWO",
     "date": "2026-12-17",
     "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Home For The Holidays",
+    "date": "2026-12-17",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1086,6 +1051,13 @@
   },
   {
     "venue": "Alberta Street Pub",
+    "title": "SUNDAY SESSIONS PRESENTS DIVA DELUXE",
+    "date": "2026-12-20",
+    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
     "title": "THE OLD TOWN DIAMONDS PRESENTS - The Love Wanga",
     "date": "2026-12-20",
     "url": "https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga",
@@ -1107,6 +1079,13 @@
   },
   {
     "venue": "Alberta Street Pub",
+    "title": "GOOD IN THE HOOD",
+    "date": "2026-12-21",
+    "url": "https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
     "date": "2026-12-21",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
@@ -1124,6 +1103,20 @@
     "title": "Tony Glausi Quartet",
     "date": "2026-12-21",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "FWIW",
+    "date": "2026-12-22",
+    "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "PDX SMOKE Wednesday Night Cigar Social",
+    "date": "2026-12-23",
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx",
     "time": ""
   },
   {
@@ -1155,6 +1148,13 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "Ms Vee",
+    "date": "2026-12-26",
+    "url": "https://www.albertastreetpub.com/music/2026/12/26/ms-vee",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-26",
@@ -1162,10 +1162,31 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "CONCRETE LEAF // EACH BOTH",
+    "date": "2026-12-27",
+    "url": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "SUNDAY SESSIONS PRESENTS DJ RENZ",
+    "date": "2026-12-27",
+    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-27",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
+    "date": "2026-12-28",
+    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
     "time": ""
   },
   {
@@ -1183,10 +1204,31 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "date": "2026-12-29",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "JASON TATE & THE SURLY UNCLES",
+    "date": "2026-12-29",
+    "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-29",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+    "date": "2026-12-30",
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
     "time": ""
   },
   {
@@ -1295,6 +1337,13 @@
     "time": ""
   },
   {
+    "venue": "Revolution Hall",
+    "title": "Dogs in a Pile",
+    "date": "2027-01-09",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "Sabroso",
     "date": "2027-01-09",
@@ -1306,6 +1355,13 @@
     "title": "Earlybirds Club \u2013 Hip-Hop & R&B Night",
     "date": "2027-01-09",
     "url": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Sarah Clarke \"Between The Bars \" - The Music of Elliott Smith",
+    "date": "2027-01-10",
+    "url": "https://www.the1905jazz.club/",
     "time": ""
   }
 ]
