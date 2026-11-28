@@ -1,48 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "The Storm Large Holiday Ordeal (Night 1)",
-    "date": "2026-11-27",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Kitschmas Crackers Black Friday",
-    "date": "2026-11-27",
-    "url": "https://www.albertastreetpub.com/music/2026/11/27/kitschmas-crackers-black-friday",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "TITS UP",
-    "date": "2026-11-27",
-    "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Grand Royale \u2013 Beastie Boys Tribute",
-    "date": "2026-11-27",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Neurosis",
-    "date": "2026-11-27",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Black Friday Boot Scoot with Silk & Steel and Dance Lessons with Peggy and Jared",
-    "date": "2026-11-27",
-    "url": "https://www.showdownpdx.com/tm-event/black-friday-boot-scoot-with-silk-steel-and-dance-lessons-with-peggy-and-jared/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "The Storm Large Holiday Ordeal (Night 2)",
     "date": "2026-11-28",
     "url": "https://aladdin-theater.com/",
@@ -60,6 +18,13 @@
     "title": "Radio Giants",
     "date": "2026-11-28",
     "url": "https://www.albertastreetpub.com/music/2026/11/28/radio-giants",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Inaugural Holiday Bazaar Brewfest",
+    "date": "2026-11-28",
+    "url": "https://www.crystalballroompdx.com/events/278692-inaugural-holiday-bazaar-brewfest/",
     "time": ""
   },
   {
@@ -266,6 +231,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Dirty Heads",
+    "date": "2026-12-03",
+    "url": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Gauri B",
     "date": "2026-12-03",
@@ -319,6 +291,13 @@
     "title": "WiFi Baby // Dead Name Factory // Combobox",
     "date": "2026-12-04",
     "url": "https://www.albertastreetpub.com/music/2026/12/4/wifi-baby-dead-name-factory-combobox",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Yule Benefit Tour 2026",
+    "date": "2026-12-04",
+    "url": "https://www.crystalballroompdx.com/events/278582-yule-benefit-tour-2026/",
     "time": ""
   },
   {
@@ -407,7 +386,7 @@
   },
   {
     "venue": "Revolution Hall",
-    "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+    "title": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
     "date": "2026-12-05",
     "url": "https://revolutionhall.com/",
     "time": ""
@@ -455,6 +434,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Buffalo Traffic Jam",
+    "date": "2026-12-06",
+    "url": "https://www.crystalballroompdx.com/events/279126-buffalo-traffic-jam/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
     "date": "2026-12-06",
@@ -498,6 +484,13 @@
   },
   {
     "venue": "The Showdown",
+    "title": "Casual Eddie",
+    "date": "2026-12-06",
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-7/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
     "title": "Katy Sue & the Holiness and Nina Yates & the Heartaches",
     "date": "2026-12-06",
     "url": "https://www.showdownpdx.com/tm-event/katy-sue-the-holiness-and-nina-yates-the-heartaches/",
@@ -525,6 +518,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Cannons",
+    "date": "2026-12-07",
+    "url": "https://www.crystalballroompdx.com/events/279127-cannons/",
+    "time": ""
+  },
+  {
     "venue": "Show Bar",
     "title": "The Low Bar Chorale",
     "date": "2026-12-07",
@@ -543,6 +543,13 @@
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-12-08",
     "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "YAELOKRE",
+    "date": "2026-12-08",
+    "url": "https://www.crystalballroompdx.com/events/277448-yaelokre/",
     "time": ""
   },
   {
@@ -581,6 +588,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Spike and the Gimme Gimmes",
+    "date": "2026-12-09",
+    "url": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Local Love Letter #31: Mary Eliza & Pillow Spiders",
     "date": "2026-12-09",
@@ -613,6 +627,13 @@
     "title": "John Badger // Cosacci // Franco",
     "date": "2026-12-10",
     "url": "https://www.albertastreetpub.com/music/2026/12/10/john-badger-cosacci-franco",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Angine De Poitrine",
+    "date": "2026-12-10",
+    "url": "https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/",
     "time": ""
   },
   {
@@ -662,6 +683,13 @@
     "title": "TITS UP",
     "date": "2026-12-11",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Angine De Poitrine",
+    "date": "2026-12-11",
+    "url": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
     "time": ""
   },
   {
@@ -749,6 +777,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Young the Giant",
+    "date": "2026-12-13",
+    "url": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "ML Johnson (Release Show)",
     "date": "2026-12-13",
@@ -833,6 +868,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "almost monday",
+    "date": "2026-12-16",
+    "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "45th Parallel Holiday Variety Show II",
     "date": "2026-12-16",
@@ -858,6 +900,13 @@
     "title": "FESTIVALE COOL NUTZ - NIGHT TWO",
     "date": "2026-12-17",
     "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
+    "date": "2026-12-17",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1159,6 +1208,13 @@
     "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
     "date": "2026-12-31",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "2000s New Year's Eve Y2K Ball",
+    "date": "2026-12-31",
+    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
     "time": ""
   },
   {
