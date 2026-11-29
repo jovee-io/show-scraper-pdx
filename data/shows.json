@@ -1,76 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "The Storm Large Holiday Ordeal (Night 2)",
-    "date": "2026-11-28",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "R.O.T.R. Presents Dreww Moon",
-    "date": "2026-11-28",
-    "url": "https://www.albertastreetpub.com/music/2026/11/28/rotr",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Radio Giants",
-    "date": "2026-11-28",
-    "url": "https://www.albertastreetpub.com/music/2026/11/28/radio-giants",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Inaugural Holiday Bazaar Brewfest",
-    "date": "2026-11-28",
-    "url": "https://www.crystalballroompdx.com/events/278692-inaugural-holiday-bazaar-brewfest/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
-    "date": "2026-11-28",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Sap",
-    "date": "2026-11-28",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Neurosis",
-    "date": "2026-11-28",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Charlie Brown III and Friends",
-    "date": "2026-11-28",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "FRIENDS IN LOW PLACES ~ 90s Country Night",
-    "date": "2026-11-28",
-    "url": "https://www.showdownpdx.com/tm-event/friends-in-low-places-90s-country-night-2/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "J-Fell & Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
-    "date": "2026-11-28",
-    "url": "https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "SOLD OUT: Marc Maron: Yammering into the Void Tour",
     "date": "2026-11-29",
     "url": "https://aladdin-theater.com/",
@@ -532,6 +462,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Square Dancing w/ Caller Steph Noll / KARAOKE @ 9:30",
+    "date": "2026-12-07",
+    "url": "https://www.showdownpdx.com/tm-event/square-dancing-15/",
+    "time": ""
+  },
+  {
     "venue": "Wonder Ballroom",
     "title": "TINY HABITS \u2013 The Keepers Tour",
     "date": "2026-12-07",
@@ -952,6 +889,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Nasalrod (7-Inch Release)",
+    "date": "2026-12-18",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Mohanad Elshieky: Green Books",
     "date": "2026-12-18",
@@ -991,6 +935,13 @@
     "title": "TELLTALE PRESENTS",
     "date": "2026-12-19",
     "url": "https://www.albertastreetpub.com/music/2026/12/19/telltale-presents",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Grass with Class featuring Band of Comerados",
+    "date": "2026-12-19",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1253,6 +1204,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "2nd Annual Dry January Fest",
+    "date": "2027-01-02",
+    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "The Disco Biscuits",
     "date": "2027-01-02",
@@ -1334,6 +1292,13 @@
     "title": "Anna\u00a0von\u00a0Hausswolff: Iconoclasts Tour",
     "date": "2027-01-11",
     "url": "https://wonderballroom.com/event/anna-von-hausswolff-iconoclasts-tour/wonder-ballroom/portland-oregon/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Hailey Niswanger",
+    "date": "2027-01-13",
+    "url": "https://www.the1905jazz.club/",
     "time": ""
   }
 ]
