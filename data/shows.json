@@ -1,33 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "A John Waters Christmas",
-    "date": "2026-12-01",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Boomerang Sky | Onion | Rei Deora",
-    "date": "2026-12-01",
-    "url": "https://www.albertastreetpub.com/music/2026/12/1/boomerang-sky-onion-rei-deora",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-12-01",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Countryside Ride and Dance Lessons with Robbie",
-    "date": "2026-12-01",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-countryside-ride-and-dance-lessons-with-robbie-3/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
     "date": "2026-12-02",
@@ -476,6 +448,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
+    "date": "2026-12-09",
+    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-spare-parts/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "John Badger // Cosacci // Franco",
     "date": "2026-12-10",
@@ -896,6 +875,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "The Shivas",
+    "date": "2026-12-20",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Show Bar",
     "title": "An Evening with Patterson Hood (of Drive-By Truckers)",
     "date": "2026-12-20",
@@ -1242,6 +1228,20 @@
     "venue": "The 1905",
     "title": "Chance Hayden 40th Birthday Show",
     "date": "2027-01-15",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Garcia Birthday Band",
+    "date": "2027-01-16",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Bobby Torres Ensemble",
+    "date": "2027-01-16",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
