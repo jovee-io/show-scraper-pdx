@@ -1,40 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
-    "date": "2026-12-02",
-    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Thoughts on Bowling",
-    "date": "2026-12-02",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "The People's Jam (FREE)",
-    "date": "2026-12-02",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Christopher Brown Quartet",
-    "date": "2026-12-02",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Madam Cooper's Country Cabaret",
-    "date": "2026-12-02",
-    "url": "https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-69/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "Zepparella the Led Zeppelin Powerhouse",
     "date": "2026-12-03",
@@ -316,16 +281,16 @@
   },
   {
     "venue": "Alberta Street Pub",
-    "title": "Bradley Knudsen",
+    "title": "Comedy & Monday Night Football Hosted by Hazel Dell Hottie",
     "date": "2026-12-07",
-    "url": "https://www.albertastreetpub.com/music/2026/12/7/bradley-knudsen",
+    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-8jk49-fgdgh",
     "time": ""
   },
   {
     "venue": "Alberta Street Pub",
-    "title": "Comedy & Monday Night Football Hosted by Hazel Dell Hottie",
+    "title": "MANY WATERS // ANN ANNIE",
     "date": "2026-12-07",
-    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-8jk49-fgdgh",
+    "url": "https://www.albertastreetpub.com/music/2026/11/15/randal-wyatt",
     "time": ""
   },
   {
@@ -455,6 +420,13 @@
     "time": ""
   },
   {
+    "venue": "Wonder Ballroom",
+    "title": "Spike and the Gimme Gimmes",
+    "date": "2026-12-09",
+    "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "John Badger // Cosacci // Franco",
     "date": "2026-12-10",
@@ -494,6 +466,13 @@
     "title": "George Fludas Trio with George Colligan and Robert Rodriguez",
     "date": "2026-12-10",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra, Max Marcos, Big Spender, Katy & the Null Sets, and more",
+    "date": "2026-12-10",
+    "url": "https://www.showdownpdx.com/tm-event/holiday-variety-show-featuring-fc-community-choir-chamber-orchestra-max-marcos-big-spender-katy-the-null-sets-and-more/",
     "time": ""
   },
   {
@@ -550,6 +529,13 @@
     "title": "Zach Connolly Quartet",
     "date": "2026-12-11",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 2",
+    "date": "2026-12-11",
+    "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/",
     "time": ""
   },
   {
@@ -910,6 +896,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "MAE.SUN 6th Annual Winter Solstice Party",
+    "date": "2026-12-21",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "An Evening with Peter Sagal -  Host of Wait Wait Don't Tell me",
     "date": "2026-12-21",
@@ -1242,6 +1235,20 @@
     "venue": "The 1905",
     "title": "Bobby Torres Ensemble",
     "date": "2027-01-16",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "True Widow",
+    "date": "2027-01-17",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Bridgetown Sextet",
+    "date": "2027-01-17",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
