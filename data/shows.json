@@ -1,55 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "Zepparella the Led Zeppelin Powerhouse",
-    "date": "2026-12-03",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "The Thesis 12 YEAR ANNIVERSARY",
-    "date": "2026-12-03",
-    "url": "https://www.albertastreetpub.com/music/2026/11/5/the-thesis-starring-4our-amp-rachel-wong-co-starring-armand-scott-petey-kemi-badu-with-music-by-dj-verbz-4w44h",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Dirty Heads",
-    "date": "2026-12-03",
-    "url": "https://www.crystalballroompdx.com/events/279125-dirty-heads/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Fat, Evil Children",
-    "date": "2026-12-03",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Dweezil Zappa DZ20: Like Father, Like Son",
-    "date": "2026-12-03",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Aimee Nolte Quartet",
-    "date": "2026-12-03",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Nug, How Strange It Is, and Bonus Room",
-    "date": "2026-12-03",
-    "url": "https://www.showdownpdx.com/tm-event/nug-how-strange-it-is-and-bonus-room/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "SOLD OUT: Cat Clyde & Dean Johnson",
     "date": "2026-12-04",
     "url": "https://aladdin-theater.com/",
@@ -78,7 +29,7 @@
   },
   {
     "venue": "Mississippi Studios",
-    "title": "Buck Meek",
+    "title": "SOLD OUT: Buck Meek",
     "date": "2026-12-04",
     "url": "https://mississippistudios.com/",
     "time": ""
@@ -337,7 +288,7 @@
   },
   {
     "venue": "Mississippi Studios",
-    "title": "Oliver Hazard",
+    "title": "SOLD OUT: Oliver Hazard",
     "date": "2026-12-08",
     "url": "https://mississippistudios.com/",
     "time": ""
@@ -417,13 +368,6 @@
     "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
     "date": "2026-12-09",
     "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-spare-parts/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "Spike and the Gimme Gimmes",
-    "date": "2026-12-09",
-    "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
     "time": ""
   },
   {
@@ -526,7 +470,7 @@
   },
   {
     "venue": "The 1905",
-    "title": "Zach Connolly Quartet",
+    "title": "Zach Connolly Quartet - 'Season's Greetings'",
     "date": "2026-12-11",
     "url": "https://www.the1905jazz.club/",
     "time": ""
@@ -554,7 +498,7 @@
   },
   {
     "venue": "Mississippi Studios",
-    "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+    "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
     "date": "2026-12-12",
     "url": "https://mississippistudios.com/",
     "time": ""
@@ -578,6 +522,13 @@
     "title": "Trio Subtonic Album Release Show",
     "date": "2026-12-12",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
+    "date": "2026-12-12",
+    "url": "https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/",
     "time": ""
   },
   {
@@ -966,6 +917,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Holiday Rehab Comedy Show",
+    "date": "2026-12-26",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-26",
@@ -1134,6 +1092,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Ninajirachi",
+    "date": "2027-01-05",
+    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Join or Die: A Screening and Conversation About Democratic Participation",
     "date": "2027-01-06",
@@ -1222,6 +1187,13 @@
     "title": "Chance Hayden 40th Birthday Show",
     "date": "2027-01-15",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "ALPHA B Presents DOC MEETS WORLD",
+    "date": "2027-01-16",
+    "url": "https://aladdin-theater.com/",
     "time": ""
   },
   {
