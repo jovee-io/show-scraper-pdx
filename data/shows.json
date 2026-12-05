@@ -1,83 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "SOLD OUT: Cat Clyde & Dean Johnson",
-    "date": "2026-12-04",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Legendary Beyons",
-    "date": "2026-12-04",
-    "url": "https://www.albertastreetpub.com/music/2026/12/4/legendary-beyons",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "WiFi Baby // Dead Name Factory // Combobox",
-    "date": "2026-12-04",
-    "url": "https://www.albertastreetpub.com/music/2026/12/4/wifi-baby-dead-name-factory-combobox",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Yule Benefit Tour 2026",
-    "date": "2026-12-04",
-    "url": "https://www.crystalballroompdx.com/events/278582-yule-benefit-tour-2026/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "SOLD OUT: Buck Meek",
-    "date": "2026-12-04",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "HARBOUR",
-    "date": "2026-12-04",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: Amber Autry: Happy Holler Tour (Early Show)",
-    "date": "2026-12-04",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: Amber Autry: Happy Holler Tour (Late Show)",
-    "date": "2026-12-04",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Nick Rolfe & Co.",
-    "date": "2026-12-04",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 1",
-    "date": "2026-12-04",
-    "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "New Constellations: It Comes In Waves Tour",
-    "date": "2026-12-04",
-    "url": "https://wonderballroom.com/event/new-constellations-it-comes-in-waves-tour/wonder-ballroom/portland-oregon/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "Matt Rogers: THIS TIME IT\u2019S *REALLY* CHRISTMAS Tour",
     "date": "2026-12-05",
     "url": "https://aladdin-theater.com/",
@@ -371,6 +294,13 @@
     "time": ""
   },
   {
+    "venue": "Wonder Ballroom",
+    "title": "Spike and the Gimme Gimmes",
+    "date": "2026-12-09",
+    "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "John Badger // Cosacci // Franco",
     "date": "2026-12-10",
@@ -571,6 +501,13 @@
     "title": "Wyatt Button Trio",
     "date": "2026-12-13",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Casual Eddie",
+    "date": "2026-12-13",
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-8/",
     "time": ""
   },
   {
@@ -1029,6 +966,20 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "The Macks",
+    "date": "2026-12-31",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
+    "date": "2026-12-31",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "The Disco Biscuits NYE",
     "date": "2026-12-31",
@@ -1117,6 +1068,13 @@
     "title": "Noah Simpson Quartet",
     "date": "2027-01-07",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Battle of the McMenamins Bands",
+    "date": "2027-01-08",
+    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "time": ""
   },
   {
@@ -1222,6 +1180,13 @@
     "title": "Bridgetown Sextet",
     "date": "2027-01-17",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "George Saunders With Keith Rosson",
+    "date": "2027-01-19",
+    "url": "https://revolutionhall.com/",
     "time": ""
   }
 ]
