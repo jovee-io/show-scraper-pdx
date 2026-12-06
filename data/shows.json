@@ -1,69 +1,6 @@
 [
   {
     "venue": "Aladdin Theater",
-    "title": "Matt Rogers: THIS TIME IT\u2019S *REALLY* CHRISTMAS Tour",
-    "date": "2026-12-05",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Dr. King Elementary Holiday Fundraiser",
-    "date": "2026-12-05",
-    "url": "https://www.albertastreetpub.com/music/2026/12/5/dr-king-elementary-holiday-fundraiser",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Lucky As Us // The Sirens // Nervous State",
-    "date": "2026-12-05",
-    "url": "https://www.albertastreetpub.com/music/2026/12/5/lucky-as-us-the-sirens-nervous-state",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "El Vez",
-    "date": "2026-12-05",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "School of Rock Portland - Fall 2026 Mid-Season Preview (FREE EVENT)",
-    "date": "2026-12-05",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
-    "date": "2026-12-05",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "A Charlie Brown Christmas with Dan Davey and Friends",
-    "date": "2026-12-05",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two Runner with Trinity Jane",
-    "date": "2026-12-05",
-    "url": "https://www.showdownpdx.com/tm-event/two-runner-2/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "feeble little horse \u2013 bitknot tour",
-    "date": "2026-12-05",
-    "url": "https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/",
-    "time": ""
-  },
-  {
-    "venue": "Aladdin Theater",
     "title": "Pete Yorn solo acoustic - 25th Anniversary of musicforthemorningafter",
     "date": "2026-12-06",
     "url": "https://aladdin-theater.com/",
@@ -116,20 +53,6 @@
     "title": "Choir! Choir! Choir!",
     "date": "2026-12-06",
     "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Behind The Scene with The Christopher Brown Quartet",
-    "date": "2026-12-06",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "CLOSED FOR PRIVATE EVENT",
-    "date": "2026-12-06",
-    "url": "https://www.the1905jazz.club/",
     "time": ""
   },
   {
@@ -529,6 +452,13 @@
     "title": "Graham Hunt / 9Million",
     "date": "2026-12-14",
     "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Jones/ KARAOKE @ 9:30",
+    "date": "2026-12-14",
+    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-miss-pralines-whip-lodge-tenderstrokes/",
     "time": ""
   },
   {
@@ -1001,6 +931,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Tezeta Band",
+    "date": "2027-01-01",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "The Disco Biscuits",
     "date": "2027-01-01",
@@ -1019,6 +956,13 @@
     "title": "2nd Annual Dry January Fest",
     "date": "2027-01-02",
     "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "50 First Jokes",
+    "date": "2027-01-02",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1187,6 +1131,13 @@
     "title": "George Saunders With Keith Rosson",
     "date": "2027-01-19",
     "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Farnell Newton and The Soul of Jazz",
+    "date": "2027-01-20",
+    "url": "https://www.the1905jazz.club/",
     "time": ""
   }
 ]
