@@ -1,47 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-12-08",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "YAELOKRE",
-    "date": "2026-12-08",
-    "url": "https://www.crystalballroompdx.com/events/277448-yaelokre/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "SOLD OUT: Oliver Hazard",
-    "date": "2026-12-08",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Alison's Halo",
-    "date": "2026-12-08",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Strawberry Guy",
-    "date": "2026-12-08",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Shorty and the Mustangs and Dance Lessons with Peggy",
-    "date": "2026-12-08",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-shorty-and-the-mustangs-and-dance-lessons-with-peggy-2/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "The Bobby Lees",
     "date": "2026-12-09",
@@ -501,6 +459,13 @@
     "title": "Austin Ford Quintet Featuring Noah Myers",
     "date": "2026-12-18",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Pistil, Sam Gelband, and Withholden",
+    "date": "2026-12-18",
+    "url": "https://www.showdownpdx.com/tm-event/pistil-sam-gelband-and-withholden/",
     "time": ""
   },
   {
@@ -1074,6 +1039,34 @@
     "venue": "The 1905",
     "title": "George Colligan Quartet",
     "date": "2027-01-22",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Brian Posehn",
+    "date": "2027-01-23",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Super Diamond - The Neil Diamond Tribute",
+    "date": "2027-01-23",
+    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Pigs on the Wing: Beyond Pompeii",
+    "date": "2027-01-23",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Charlie Brown III Quartet",
+    "date": "2027-01-23",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
