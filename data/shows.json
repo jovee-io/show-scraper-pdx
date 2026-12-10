@@ -1,68 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "The Bobby Lees",
-    "date": "2026-12-09",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "PDX SMOKE Presents - Wednesday Night Social - Cigars, Dominos & Music",
-    "date": "2026-12-09",
-    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-xc2zg",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Spike and the Gimme Gimmes",
-    "date": "2026-12-09",
-    "url": "https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Local Love Letter #31: Mary Eliza & Pillow Spiders",
-    "date": "2026-12-09",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "SOLD OUT: Bryan Andrews",
-    "date": "2026-12-09",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "Lady Killers hosted by Ally J Ward & Devan Daily",
-    "date": "2026-12-09",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Arietta Ward Birthday Show",
-    "date": "2026-12-09",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts",
-    "date": "2026-12-09",
-    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-spare-parts/",
-    "time": ""
-  },
-  {
-    "venue": "Wonder Ballroom",
-    "title": "Spike and the Gimme Gimmes",
-    "date": "2026-12-09",
-    "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "John Badger // Cosacci // Franco",
     "date": "2026-12-10",
@@ -189,6 +126,13 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "Tis the Season Drive with DJ Eddie",
+    "date": "2026-12-12",
+    "url": "https://www.albertastreetpub.com/music/2026/12/12/dj-eddie",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
     "date": "2026-12-12",
@@ -221,6 +165,13 @@
     "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
     "date": "2026-12-12",
     "url": "https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Coffee & Cigar - Private Event Hosted By Smitty",
+    "date": "2026-12-13",
+    "url": "https://www.albertastreetpub.com/music/2026/12/13/coffee-amp-cigar-private-event-hosted-by-smitty",
     "time": ""
   },
   {
@@ -295,7 +246,7 @@
   },
   {
     "venue": "The Showdown",
-    "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Jones/ KARAOKE @ 9:30",
+    "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Mu\u00f1oz/ KARAOKE @ 9:30",
     "date": "2026-12-14",
     "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-miss-pralines-whip-lodge-tenderstrokes/",
     "time": ""
@@ -385,13 +336,6 @@
     "time": ""
   },
   {
-    "venue": "Alberta Street Pub",
-    "title": "FESTIVALE COOL NUTZ - NIGHT TWO",
-    "date": "2026-12-17",
-    "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
     "date": "2026-12-17",
@@ -420,6 +364,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Country Waltz with Western Edition and Dance Lessons with CJ\u2019s Country Dance Instruction",
+    "date": "2026-12-17",
+    "url": "https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/",
+    "time": ""
+  },
+  {
     "venue": "Aladdin Theater",
     "title": "TATAS for TOYS",
     "date": "2026-12-18",
@@ -435,9 +386,9 @@
   },
   {
     "venue": "Alberta Street Pub",
-    "title": "Kyle Linneman Holiday Show",
+    "title": "FESTIVALE COOL NUTZ - NIGHT TWO",
     "date": "2026-12-18",
-    "url": "https://www.albertastreetpub.com/music/2026/11/18/kyle-linneman-holiday-show",
+    "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5",
     "time": ""
   },
   {
@@ -596,7 +547,14 @@
   },
   {
     "venue": "Alberta Street Pub",
-    "title": "FWIW",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "date": "2026-12-22",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Cully Crossroads",
     "date": "2026-12-22",
     "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
     "time": ""
@@ -791,6 +749,13 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "ROTR Showcase",
+    "date": "2027-01-01",
+    "url": "https://www.albertastreetpub.com/music/2026/12/9/rotr-showcase",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Tezeta Band",
     "date": "2027-01-01",
@@ -809,6 +774,13 @@
     "title": "CLOSED ON NEW YEAR'S DAY",
     "date": "2027-01-01",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Ramblin' Rose",
+    "date": "2027-01-02",
+    "url": "https://www.albertastreetpub.com/music/2027/1/2/ramblin-rose",
     "time": ""
   },
   {
@@ -840,6 +812,20 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "HOT LOV'N JAZZ BABIES",
+    "date": "2027-01-03",
+    "url": "https://www.albertastreetpub.com/music/2027/1/3/hot-lovn-jazz-babies",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "SUNDAY SESSIONS FEATURING CHARLIE BROWN III",
+    "date": "2027-01-03",
+    "url": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "Camille Tredoux",
     "date": "2027-01-03",
@@ -847,10 +833,31 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
+    "date": "2027-01-04",
+    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph-edj56",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "date": "2027-01-05",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees",
+    "time": ""
+  },
+  {
     "venue": "Crystal Ballroom",
     "title": "Ninajirachi",
     "date": "2027-01-05",
     "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
+    "date": "2027-01-06",
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc",
     "time": ""
   },
   {
@@ -882,6 +889,13 @@
     "time": ""
   },
   {
+    "venue": "Alberta Street Pub",
+    "title": "TITS UP",
+    "date": "2027-01-08",
+    "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
+    "time": ""
+  },
+  {
     "venue": "Crystal Ballroom",
     "title": "Battle of the McMenamins Bands",
     "date": "2027-01-08",
@@ -900,6 +914,20 @@
     "title": "Cory Limuaco and Friends",
     "date": "2027-01-08",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "Lunch & Soul Featuring Mel Brown",
+    "date": "2027-01-09",
+    "url": "https://www.albertastreetpub.com/music/2025/12/6/lunch-amp-soul-with-the-mel-brown-organ-trio-j3l4b",
+    "time": ""
+  },
+  {
+    "venue": "Alberta Street Pub",
+    "title": "The Lonesomes",
+    "date": "2027-01-09",
+    "url": "https://www.albertastreetpub.com/music/2027/1/9/the-lonesomes",
     "time": ""
   },
   {
@@ -942,6 +970,20 @@
     "title": "Anna\u00a0von\u00a0Hausswolff: Iconoclasts Tour",
     "date": "2027-01-11",
     "url": "https://wonderballroom.com/event/anna-von-hausswolff-iconoclasts-tour/wonder-ballroom/portland-oregon/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Low Bar Chorale",
+    "date": "2027-01-12",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Swirlies",
+    "date": "2027-01-12",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1067,6 +1109,13 @@
     "venue": "The 1905",
     "title": "Charlie Brown III Quartet",
     "date": "2027-01-23",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Eldon T. Jones",
+    "date": "2027-01-24",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
