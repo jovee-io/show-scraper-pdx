@@ -1,68 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "SOLD OUT: Pokey LaFarge",
-    "date": "2026-12-11",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Jonny Cool // Mic Crenshaw",
-    "date": "2026-12-11",
-    "url": "https://www.albertastreetpub.com/music/2026/12/11/jonny-cool-mic-crenshaw",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "TITS UP",
-    "date": "2026-12-11",
-    "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Angine De Poitrine",
-    "date": "2026-12-11",
-    "url": "https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
-    "date": "2026-12-11",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Mason Jennings",
-    "date": "2026-12-11",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "DESI BANKS: YOUR FAVORITE COUSIN",
-    "date": "2026-12-11",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Zach Connolly Quartet - 'Season's Greetings'",
-    "date": "2026-12-11",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more",
-    "date": "2026-12-11",
-    "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "Lunch & Soul with the Mel Brown Organ Trio",
     "date": "2026-12-12",
@@ -469,6 +406,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Casual Eddie",
+    "date": "2026-12-20",
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-9/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "GOOD IN THE HOOD",
     "date": "2026-12-21",
@@ -491,7 +435,7 @@
   },
   {
     "venue": "Revolution Hall",
-    "title": "An Evening with Peter Sagal -  Host of Wait Wait Don't Tell me",
+    "title": "RESCHEDULED TO 4/11/27: An Evening with Peter Sagal -  Host of Wait Wait Don't Tell me",
     "date": "2026-12-21",
     "url": "https://revolutionhall.com/",
     "time": ""
@@ -1008,6 +952,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
+    "date": "2027-01-15",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "Chance Hayden 40th Birthday Show",
     "date": "2027-01-15",
@@ -1019,6 +970,13 @@
     "title": "ALPHA B Presents DOC MEETS WORLD",
     "date": "2027-01-16",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Immersion",
+    "date": "2027-01-16",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
