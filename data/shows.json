@@ -1,62 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Lunch & Soul with the Mel Brown Organ Trio",
-    "date": "2026-12-12",
-    "url": "https://www.albertastreetpub.com/music/2025/12/6/lunch-amp-soul-with-the-mel-brown-organ-trio-e5d8g",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "The Holiday Jam - An Ugly Sweater Party",
-    "date": "2026-12-12",
-    "url": "https://www.albertastreetpub.com/music/2026/12/12/the-holiday-jam-an-ugly-sweater-party",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Tis the Season Drive with DJ Eddie",
-    "date": "2026-12-12",
-    "url": "https://www.albertastreetpub.com/music/2026/12/12/dj-eddie",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
-    "date": "2026-12-12",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Robber Robber",
-    "date": "2026-12-12",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "The Pineapple Thief",
-    "date": "2026-12-12",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Trio Subtonic Album Release Show",
-    "date": "2026-12-12",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
-    "date": "2026-12-12",
-    "url": "https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "Coffee & Cigar - Private Event Hosted By Smitty",
     "date": "2026-12-13",
     "url": "https://www.albertastreetpub.com/music/2026/12/13/coffee-amp-cigar-private-event-hosted-by-smitty",
@@ -445,6 +389,13 @@
     "title": "Tony Glausi Quartet",
     "date": "2026-12-21",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Winter Solstice Celebration: Butterchurch/Sm\u00f6rkyrka with Scandi Dance Lessons and A Winter Song Circle",
+    "date": "2026-12-21",
+    "url": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
     "time": ""
   },
   {
@@ -1008,10 +959,24 @@
     "time": ""
   },
   {
+    "venue": "Polaris Hall",
+    "title": "The Magic Of 7",
+    "date": "2027-01-19",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "George Saunders With Keith Rosson",
     "date": "2027-01-19",
     "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Carmen Christopher",
+    "date": "2027-01-20",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1067,6 +1032,13 @@
     "venue": "The 1905",
     "title": "Eldon T. Jones",
     "date": "2027-01-24",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "The Superjazzers",
+    "date": "2027-01-27",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
