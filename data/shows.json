@@ -1,62 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Coffee & Cigar - Private Event Hosted By Smitty",
-    "date": "2026-12-13",
-    "url": "https://www.albertastreetpub.com/music/2026/12/13/coffee-amp-cigar-private-event-hosted-by-smitty",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Donna Jones - HOLLA-DAY SHOW",
-    "date": "2026-12-13",
-    "url": "https://www.albertastreetpub.com/music/2026/12/13/donna-jones-holla-day-show",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "SUNDAY SESSIONS PRESENTS Madison Rose & Party After",
-    "date": "2026-12-13",
-    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Young the Giant",
-    "date": "2026-12-13",
-    "url": "https://www.crystalballroompdx.com/events/279128-young-the-giant/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "ML Johnson (Release Show)",
-    "date": "2026-12-13",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Ruby Haunt",
-    "date": "2026-12-13",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Wyatt Button Trio",
-    "date": "2026-12-13",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Casual Eddie",
-    "date": "2026-12-13",
-    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-8/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "Comedy & Monday Night Football Hosted by Hazel Dell Hottie",
     "date": "2026-12-14",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-8jk49-fgdgh-7ptcm",
@@ -410,6 +354,13 @@
     "title": "Cully Crossroads",
     "date": "2026-12-22",
     "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy",
+    "date": "2026-12-22",
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
     "time": ""
   },
   {
@@ -987,6 +938,20 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Satsang",
+    "date": "2027-01-21",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Tara Clerkin Trio",
+    "date": "2027-01-21",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "Kerry Politzer and Bossa PDX - 3rd Annual Jobim Celebration",
     "date": "2027-01-21",
@@ -1039,6 +1004,27 @@
     "venue": "The 1905",
     "title": "The Superjazzers",
     "date": "2027-01-27",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Fruition",
+    "date": "2027-01-28",
+    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
+    "time": ""
+  },
+  {
+    "venue": "Show Bar",
+    "title": "Zach Seabaugh",
+    "date": "2027-01-28",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Love Electric with Galen Clark",
+    "date": "2027-01-28",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
