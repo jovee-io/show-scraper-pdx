@@ -1,33 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "Comedy & Monday Night Football Hosted by Hazel Dell Hottie",
-    "date": "2026-12-14",
-    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-8jk49-fgdgh-7ptcm",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "YULE BE SORRY - BRADY TUCSON // HANNAH GLAVOR // LEXIE",
-    "date": "2026-12-14",
-    "url": "https://www.albertastreetpub.com/music/2026/12/14/yule-be-sorry-brady-tucson-hannah-glavor-lexie",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Graham Hunt / 9Million",
-    "date": "2026-12-14",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Mu\u00f1oz/ KARAOKE @ 9:30",
-    "date": "2026-12-14",
-    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-miss-pralines-whip-lodge-tenderstrokes/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "JD McPherson - SOCKS: A Rock N\u2019 Roll Christmas Tour",
     "date": "2026-12-15",
@@ -239,7 +211,7 @@
   },
   {
     "venue": "Revolution Hall",
-    "title": "Snow Bar Chorale",
+    "title": "SOLD OUT: Snow Bar Chorale",
     "date": "2026-12-19",
     "url": "https://revolutionhall.com/",
     "time": ""
@@ -375,6 +347,13 @@
     "title": "CLOSED FOR THE HOLIDAYS",
     "date": "2026-12-23",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet with TK's Four Dollars Short",
+    "date": "2026-12-23",
+    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-james-sasser-quintet/",
     "time": ""
   },
   {
@@ -959,6 +938,20 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Taper's Choice",
+    "date": "2027-01-22",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Angela Autumn",
+    "date": "2027-01-22",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "George Colligan Quartet",
     "date": "2027-01-22",
@@ -1025,6 +1018,34 @@
     "venue": "The 1905",
     "title": "Love Electric with Galen Clark",
     "date": "2027-01-28",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Dina Martina",
+    "date": "2027-01-29",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Portland's Folk Festival",
+    "date": "2027-01-29",
+    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
+    "time": ""
+  },
+  {
+    "venue": "Show Bar",
+    "title": "SOLD OUT: Locked On Blazers (Live Podcast)",
+    "date": "2027-01-29",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Shaymus Hanlin and The Dear Hearts",
+    "date": "2027-01-29",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
