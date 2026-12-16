@@ -1,40 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "JD McPherson - SOCKS: A Rock N\u2019 Roll Christmas Tour",
-    "date": "2026-12-15",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-12-15",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "SOLD OUT: Swervedriver raise at 35",
-    "date": "2026-12-15",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "Criminal\u00a0Presents: Don't Worry with Phoebe Judge",
-    "date": "2026-12-15",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-    "date": "2026-12-15",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
     "date": "2026-12-16",
@@ -46,13 +11,6 @@
     "title": "The 2nd Annual POH-Hop Connect 4 Championship",
     "date": "2026-12-16",
     "url": "https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "almost monday",
-    "date": "2026-12-16",
-    "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
     "time": ""
   },
   {
@@ -399,6 +357,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy",
+    "date": "2026-12-26",
+    "url": "https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "CONCRETE LEAF // EACH BOTH",
     "date": "2026-12-27",
@@ -497,13 +462,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "2000s New Year's Eve Y2K Ball",
-    "date": "2026-12-31",
-    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Macks",
     "date": "2026-12-31",
@@ -574,13 +532,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "2nd Annual Dry January Fest",
-    "date": "2027-01-02",
-    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "50 First Jokes",
     "date": "2027-01-02",
@@ -637,13 +588,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Ninajirachi",
-    "date": "2027-01-05",
-    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
     "date": "2027-01-06",
@@ -683,13 +627,6 @@
     "title": "TITS UP",
     "date": "2027-01-08",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Battle of the McMenamins Bands",
-    "date": "2027-01-08",
-    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "time": ""
   },
   {
@@ -826,13 +763,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "DJ Meredith Marks",
-    "date": "2027-01-15",
-    "url": "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
@@ -966,10 +896,10 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Super Diamond - The Neil Diamond Tribute",
+    "venue": "Mississippi Studios",
+    "title": "Youth Fountain",
     "date": "2027-01-23",
-    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1001,13 +931,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Fruition",
-    "date": "2027-01-28",
-    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
-    "time": ""
-  },
-  {
     "venue": "Show Bar",
     "title": "Zach Seabaugh",
     "date": "2027-01-28",
@@ -1029,13 +952,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-29",
-    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
-    "time": ""
-  },
-  {
     "venue": "Show Bar",
     "title": "SOLD OUT: Locked On Blazers (Live Podcast)",
     "date": "2027-01-29",
@@ -1046,6 +962,27 @@
     "venue": "The 1905",
     "title": "Shaymus Hanlin and The Dear Hearts",
     "date": "2027-01-29",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Bonnie \u201cPrince\u201d Billy (Night 1)",
+    "date": "2027-01-30",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Bad Suns - Disappear Here: A Ten Year Celebration",
+    "date": "2027-01-30",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Sherry Alves and Quatro Cantos",
+    "date": "2027-01-30",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
