@@ -1,48 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
-    "date": "2026-12-16",
-    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "The 2nd Annual POH-Hop Connect 4 Championship",
-    "date": "2026-12-16",
-    "url": "https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "almost monday",
-    "date": "2026-12-16",
-    "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "45th Parallel Holiday Variety Show II",
-    "date": "2026-12-16",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Farnell Newton's The Soul of Jazz",
-    "date": "2026-12-16",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
-    "date": "2026-12-16",
-    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-william-surly-the-barroom-gospel-and-keston-brouillette-the-pickled-hearts-7/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "FESTIVALE COOL NUTZ - NIGHT ONE",
     "date": "2026-12-17",
     "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one",
@@ -413,6 +371,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Square Dancing with Caller Jane Palmieri and Alexander Mu\u00f1oz with Forty Drop Few/Karaoke @ 9:30",
+    "date": "2026-12-28",
+    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-12-29",
@@ -718,6 +683,13 @@
     "title": "Lil' Lilith Fair",
     "date": "2027-01-09",
     "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Stomptown",
+    "date": "2027-01-09",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1081,6 +1053,27 @@
     "venue": "The 1905",
     "title": "Sherry Alves and Quatro Cantos",
     "date": "2027-01-30",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Bonnie \u201cPrince\u201d Billy (Night 2)",
+    "date": "2027-01-31",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Lotus",
+    "date": "2027-01-31",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Mel Brown B3 Organ Group",
+    "date": "2027-01-31",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
