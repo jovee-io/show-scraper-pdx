@@ -1,47 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "FESTIVALE COOL NUTZ - NIGHT ONE",
-    "date": "2026-12-17",
-    "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
-    "date": "2026-12-17",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Home For The Holidays",
-    "date": "2026-12-17",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "YOB",
-    "date": "2026-12-17",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Kerry Politzer and Bossa PDX",
-    "date": "2026-12-17",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-    "date": "2026-12-17",
-    "url": "https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "TATAS for TOYS",
     "date": "2026-12-18",
@@ -399,6 +357,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+    "date": "2026-12-29",
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
     "date": "2026-12-30",
@@ -431,13 +396,6 @@
     "title": "SUITS, SIPS & SLOW JAMS",
     "date": "2026-12-31",
     "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "2000s New Year's Eve Y2K Ball",
-    "date": "2026-12-31",
-    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
     "time": ""
   },
   {
@@ -511,13 +469,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "2nd Annual Dry January Fest",
-    "date": "2027-01-02",
-    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "50 First Jokes",
     "date": "2027-01-02",
@@ -581,13 +532,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Ninajirachi",
-    "date": "2027-01-05",
-    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
     "date": "2027-01-06",
@@ -634,13 +578,6 @@
     "title": "TITS UP",
     "date": "2027-01-08",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Battle of the McMenamins Bands",
-    "date": "2027-01-08",
-    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "time": ""
   },
   {
@@ -784,13 +721,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "DJ Meredith Marks",
-    "date": "2027-01-15",
-    "url": "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
@@ -809,13 +739,6 @@
     "title": "ALPHA B Presents DOC MEETS WORLD",
     "date": "2027-01-16",
     "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Decadent 80s Dance Party",
-    "date": "2027-01-16",
-    "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
     "time": ""
   },
   {
@@ -931,13 +854,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Super Diamond - The Neil Diamond Tribute",
-    "date": "2027-01-23",
-    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Youth Fountain",
     "date": "2027-01-23",
@@ -973,6 +889,13 @@
     "time": ""
   },
   {
+    "venue": "Mississippi Studios",
+    "title": "Pocket",
+    "date": "2027-01-27",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
     "venue": "The 1905",
     "title": "The Superjazzers",
     "date": "2027-01-27",
@@ -980,10 +903,10 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Fruition",
+    "venue": "Mississippi Studios",
+    "title": "Death Valley Girls",
     "date": "2027-01-28",
-    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1008,13 +931,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-29",
-    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
-    "time": ""
-  },
-  {
     "venue": "Show Bar",
     "title": "SOLD OUT: Locked On Blazers (Live Podcast)",
     "date": "2027-01-29",
@@ -1033,13 +949,6 @@
     "title": "Bonnie \u201cPrince\u201d Billy (Night 1)",
     "date": "2027-01-30",
     "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-30",
-    "url": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
     "time": ""
   },
   {
