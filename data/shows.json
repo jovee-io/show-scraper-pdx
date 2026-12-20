@@ -1,68 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "True Loves",
-    "date": "2026-12-19",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Drag Brunch Hosted by Nicoleonoscopi!",
-    "date": "2026-12-19",
-    "url": "https://www.albertastreetpub.com/music/2026/5/2/drag-brunch-hosted-by-nicoleonoscopi-t2lnw",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Goth Video Dance Night",
-    "date": "2026-12-19",
-    "url": "https://www.albertastreetpub.com/music/2026/3/21/video-goth-night-ckrzs",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "TELLTALE PRESENTS",
-    "date": "2026-12-19",
-    "url": "https://www.albertastreetpub.com/music/2026/12/19/telltale-presents",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "A Holiday Spectacular with Mitch & His Merry Melody Makers",
-    "date": "2026-12-19",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "Grass with Class featuring Band of Comerados",
-    "date": "2026-12-19",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: Snow Bar Chorale",
-    "date": "2026-12-19",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Charlie Brown III Holiday Show",
-    "date": "2026-12-19",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Honky Tonk Christmas with Pati Rojas Band, William Surly and the Barroom Gospel Band, Keston Brouillette and the Pickled Hearts, and Jake and the Hill People",
-    "date": "2026-12-19",
-    "url": "https://www.showdownpdx.com/tm-event/honky-tonk-christmas-with-pati-rojas-band-william-surly-and-the-barroom-gospel-band-keston-brouillette-and-the-pickled-hearts-and-jake-and-the-hill-people/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "SUNDAY SESSIONS PRESENTS DIVA DELUXE",
     "date": "2026-12-20",
@@ -357,13 +294,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "2000s New Year's Eve Y2K Ball",
-    "date": "2026-12-31",
-    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Macks",
     "date": "2026-12-31",
@@ -399,6 +329,13 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "Tropical Latin Goth Club NYE Pari",
+    "date": "2026-12-31",
+    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "R.O.T.R. Presents R.O.T.R. All Stars",
     "date": "2027-01-01",
@@ -431,13 +368,6 @@
     "title": "Ramblin' Rose",
     "date": "2027-01-02",
     "url": "https://www.albertastreetpub.com/music/2027/1/2/ramblin-rose",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "2nd Annual Dry January Fest",
-    "date": "2027-01-02",
-    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
     "time": ""
   },
   {
@@ -504,13 +434,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Ninajirachi",
-    "date": "2027-01-05",
-    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
     "date": "2027-01-06",
@@ -557,13 +480,6 @@
     "title": "TITS UP",
     "date": "2027-01-08",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Battle of the McMenamins Bands",
-    "date": "2027-01-08",
-    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "time": ""
   },
   {
@@ -680,7 +596,7 @@
   },
   {
     "venue": "The 1905",
-    "title": "Hailey Niswanger",
+    "title": "MAE.SUN",
     "date": "2027-01-13",
     "url": "https://www.the1905jazz.club/",
     "time": ""
@@ -707,13 +623,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "DJ Meredith Marks",
-    "date": "2027-01-15",
-    "url": "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
@@ -732,13 +641,6 @@
     "title": "ALPHA B Presents DOC MEETS WORLD",
     "date": "2027-01-16",
     "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Decadent 80s Dance Party",
-    "date": "2027-01-16",
-    "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
     "time": ""
   },
   {
@@ -854,13 +756,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Super Diamond - The Neil Diamond Tribute",
-    "date": "2027-01-23",
-    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Youth Fountain",
     "date": "2027-01-23",
@@ -917,13 +812,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Fruition",
-    "date": "2027-01-28",
-    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Death Valley Girls",
     "date": "2027-01-28",
@@ -952,10 +840,17 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
+    "venue": "Mississippi Studios",
+    "title": "Port Velvet",
     "date": "2027-01-29",
-    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "Nat & Alex Wolff - The Soon Tour",
+    "date": "2027-01-29",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -984,13 +879,6 @@
     "title": "Bonnie \u201cPrince\u201d Billy (Night 1)",
     "date": "2027-01-30",
     "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-30",
-    "url": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
     "time": ""
   },
   {
@@ -1033,6 +921,27 @@
     "title": "Science on Tap: The Counting of Crows",
     "date": "2027-02-02",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Falco & Book Play Jerry Garcia",
+    "date": "2027-02-03",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Celebrating the 100th Birthday of Stan Getz and Antonio Carlos Jobim",
+    "date": "2027-02-03",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Christopher Brown Quartet",
+    "date": "2027-02-03",
+    "url": "https://www.the1905jazz.club/",
     "time": ""
   }
 ]
