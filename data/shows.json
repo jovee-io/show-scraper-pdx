@@ -1,48 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "SUNDAY SESSIONS PRESENTS DIVA DELUXE",
-    "date": "2026-12-20",
-    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "THE OLD TOWN DIAMONDS PRESENTS - The Love Wanga",
-    "date": "2026-12-20",
-    "url": "https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "The Shivas",
-    "date": "2026-12-20",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "An Evening with Patterson Hood (of Drive-By Truckers)",
-    "date": "2026-12-20",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Mel Brown B3 Organ Group",
-    "date": "2026-12-20",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Casual Eddie",
-    "date": "2026-12-20",
-    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-9/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
     "date": "2026-12-21",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
@@ -294,6 +252,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "2000s New Year's Eve Y2K Ball",
+    "date": "2026-12-31",
+    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "The Macks",
     "date": "2026-12-31",
@@ -364,10 +329,24 @@
     "time": ""
   },
   {
+    "venue": "The Showdown",
+    "title": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
+    "date": "2027-01-01",
+    "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "Ramblin' Rose",
     "date": "2027-01-02",
     "url": "https://www.albertastreetpub.com/music/2027/1/2/ramblin-rose",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "2nd Annual Dry January Fest",
+    "date": "2027-01-02",
+    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
     "time": ""
   },
   {
@@ -434,6 +413,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Ninajirachi",
+    "date": "2027-01-05",
+    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
+    "time": ""
+  },
+  {
     "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
     "date": "2027-01-06",
@@ -483,6 +469,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Battle of the McMenamins Bands",
+    "date": "2027-01-08",
+    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Family Worship Center & White Lightning Co. (Album Release)",
     "date": "2027-01-08",
@@ -519,7 +512,7 @@
   },
   {
     "venue": "Mississippi Studios",
-    "title": "Lil' Lilith Fair",
+    "title": "SOLD OUT: Lil' Lilith Fair",
     "date": "2027-01-09",
     "url": "https://mississippistudios.com/",
     "time": ""
@@ -623,6 +616,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "DJ Meredith Marks",
+    "date": "2027-01-15",
+    "url": "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
@@ -641,6 +641,13 @@
     "title": "ALPHA B Presents DOC MEETS WORLD",
     "date": "2027-01-16",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Decadent 80s Dance Party",
+    "date": "2027-01-16",
+    "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
     "time": ""
   },
   {
@@ -756,6 +763,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Super Diamond - The Neil Diamond Tribute",
+    "date": "2027-01-23",
+    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Youth Fountain",
     "date": "2027-01-23",
@@ -812,6 +826,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Fruition",
+    "date": "2027-01-28",
+    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
+    "time": ""
+  },
+  {
     "venue": "Mississippi Studios",
     "title": "Death Valley Girls",
     "date": "2027-01-28",
@@ -837,6 +858,13 @@
     "title": "Dina Martina",
     "date": "2027-01-29",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Portland's Folk Festival",
+    "date": "2027-01-29",
+    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
     "time": ""
   },
   {
@@ -879,6 +907,20 @@
     "title": "Bonnie \u201cPrince\u201d Billy (Night 1)",
     "date": "2027-01-30",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "Portland's Folk Festival",
+    "date": "2027-01-30",
+    "url": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Cytrus",
+    "date": "2027-01-30",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -941,6 +983,34 @@
     "venue": "The 1905",
     "title": "Christopher Brown Quartet",
     "date": "2027-02-03",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED\u2026the tour",
+    "date": "2027-02-04",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Keller Auditorium",
+    "title": "The Piano Guys",
+    "date": "2027-02-04",
+    "url": "https://www.etix.com/ticket/p/48937056/the-piano-guys-portland-keller-auditorium-",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Brandy Clark: Take Flight World Tour",
+    "date": "2027-02-04",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Ember: Featuring Caleb Wheeler Curtis, Noah Garabedian and Vinnie Sperrazza",
+    "date": "2027-02-04",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
