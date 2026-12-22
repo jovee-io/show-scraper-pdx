@@ -1,41 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "date": "2026-12-21",
-    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "MAE.SUN 6th Annual Winter Solstice Party",
-    "date": "2026-12-21",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "RESCHEDULED TO 4/11/27: An Evening with Peter Sagal -  Host of Wait Wait Don't Tell me",
-    "date": "2026-12-21",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "Tony Glausi Quartet",
-    "date": "2026-12-21",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Winter Solstice Celebration: Butterchurch/Sm\u00f6rkyrka with Scandi Dance Lessons and A Winter Song Circle",
-    "date": "2026-12-21",
-    "url": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-12-22",
     "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
@@ -368,6 +333,13 @@
     "title": "Greg Goebel Trio",
     "date": "2027-01-02",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
+    "date": "2027-01-02",
+    "url": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
     "time": ""
   },
   {
@@ -924,6 +896,13 @@
     "time": ""
   },
   {
+    "venue": "Polaris Hall",
+    "title": "Life During Wartime - Talking Heads Experience",
+    "date": "2027-01-30",
+    "url": "https://polarishall.com/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Bad Suns - Disappear Here: A Ten Year Celebration",
     "date": "2027-01-30",
@@ -1011,6 +990,27 @@
     "venue": "The 1905",
     "title": "Ember: Featuring Caleb Wheeler Curtis, Noah Garabedian and Vinnie Sperrazza",
     "date": "2027-02-04",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Legends: Keola Beamer & Henry Kapono, with Moanalani Beamer, hula",
+    "date": "2027-02-05",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Document",
+    "date": "2027-02-05",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Kevin Deitz Quintet",
+    "date": "2027-02-05",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
