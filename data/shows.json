@@ -1,27 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-12-22",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Cully Crossroads",
-    "date": "2026-12-22",
-    "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy",
-    "date": "2026-12-22",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social",
     "date": "2026-12-23",
     "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx",
@@ -368,6 +347,13 @@
     "title": "Camille Tredoux",
     "date": "2027-01-03",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Casual Eddie",
+    "date": "2027-01-03",
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-11/",
     "time": ""
   },
   {
@@ -1011,6 +997,34 @@
     "venue": "The 1905",
     "title": "Kevin Deitz Quintet",
     "date": "2027-02-05",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Taken by the Sky \u2013 Fleetwood Mac Tribute: Rumours 50th Anniversary",
+    "date": "2027-02-06",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Crystal Ballroom",
+    "title": "4th Annual Celebration of the 1968 Grateful Dead Concerts",
+    "date": "2027-02-06",
+    "url": "https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Document",
+    "date": "2027-02-06",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Kirk Kalbfleisch Birthday Show",
+    "date": "2027-02-06",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
