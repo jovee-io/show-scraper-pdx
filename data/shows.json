@@ -1,41 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "JT WISE BAND PLAYS DEAD",
-    "date": "2026-12-26",
-    "url": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "Ms Vee",
-    "date": "2026-12-26",
-    "url": "https://www.albertastreetpub.com/music/2026/12/26/ms-vee",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "Holiday Rehab Comedy Show",
-    "date": "2026-12-26",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "CLOSED FOR THE HOLIDAYS",
-    "date": "2026-12-26",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy",
-    "date": "2026-12-26",
-    "url": "https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "CONCRETE LEAF // EACH BOTH",
     "date": "2026-12-27",
     "url": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
@@ -85,7 +50,7 @@
   },
   {
     "venue": "The Showdown",
-    "title": "Square Dancing with Caller Jane Palmieri and Alexander Mu\u00f1oz with Forty Drop Few/Karaoke @ 9:30",
+    "title": "Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",
     "date": "2026-12-28",
     "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
     "time": ""
@@ -158,13 +123,6 @@
     "title": "SUITS, SIPS & SLOW JAMS",
     "date": "2026-12-31",
     "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "2000s New Year's Eve Y2K Ball",
-    "date": "2026-12-31",
-    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
     "time": ""
   },
   {
@@ -256,13 +214,6 @@
     "title": "Sadboy Union // Elle Archer // Reptile Lovechild // Cassie Candles",
     "date": "2027-01-02",
     "url": "https://www.albertastreetpub.com/music/2027/1/2/sadboy-union-elle-archer-reptile-lovechild-cassie-candles",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "2nd Annual Dry January Fest",
-    "date": "2027-01-02",
-    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
     "time": ""
   },
   {
@@ -364,10 +315,10 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Ninajirachi",
+    "venue": "The Showdown",
+    "title": "Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie",
     "date": "2027-01-05",
-    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/",
     "time": ""
   },
   {
@@ -417,13 +368,6 @@
     "title": "TITS UP",
     "date": "2027-01-08",
     "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Battle of the McMenamins Bands",
-    "date": "2027-01-08",
-    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "time": ""
   },
   {
@@ -609,13 +553,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "DJ Meredith Marks",
-    "date": "2027-01-15",
-    "url": "https://www.crystalballroompdx.com/events/278967-dj-meredith-marks/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
     "date": "2027-01-15",
@@ -648,13 +585,6 @@
     "title": "GRUPO MASATO",
     "date": "2027-01-16",
     "url": "https://www.albertastreetpub.com/music/2027/1/16/grupo-masato",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Decadent 80s Dance Party",
-    "date": "2027-01-16",
-    "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
     "time": ""
   },
   {
@@ -840,13 +770,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Super Diamond - The Neil Diamond Tribute",
-    "date": "2027-01-23",
-    "url": "https://www.crystalballroompdx.com/events/279034-super-diamond-the-neil-diamond-tribute/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Youth Fountain",
     "date": "2027-01-23",
@@ -945,13 +868,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Fruition",
-    "date": "2027-01-28",
-    "url": "https://www.crystalballroompdx.com/events/278536-fruition/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Death Valley Girls",
     "date": "2027-01-28",
@@ -991,13 +907,6 @@
     "title": "PDX MEMOREX",
     "date": "2027-01-29",
     "url": "https://www.albertastreetpub.com/music/2027/1/29/pdx-memorex",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-29",
-    "url": "https://www.crystalballroompdx.com/events/276751-portlands-folk-festival/",
     "time": ""
   },
   {
@@ -1050,13 +959,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Portland's Folk Festival",
-    "date": "2027-01-30",
-    "url": "https://www.crystalballroompdx.com/events/276749-portlands-folk-festival/",
-    "time": ""
-  },
-  {
     "venue": "Mississippi Studios",
     "title": "Cytrus",
     "date": "2027-01-30",
@@ -1096,6 +998,13 @@
     "title": "CHAMBERLAIN GONZALEZ // TIM KARPLUS",
     "date": "2027-01-31",
     "url": "https://www.albertastreetpub.com/music/2027/1/31/chamberlain-gonzalez-tim-karplus",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Sama Dams",
+    "date": "2027-01-31",
+    "url": "https://mississippistudios.com/",
     "time": ""
   },
   {
@@ -1197,13 +1106,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "4th Annual Celebration of the 1968 Grateful Dead Concerts",
-    "date": "2027-02-06",
-    "url": "https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/",
-    "time": ""
-  },
-  {
     "venue": "Revolution Hall",
     "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Document",
     "date": "2027-02-06",
@@ -1225,16 +1127,30 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Crystal Blocks\u2019 113th Birthday Bash",
+    "venue": "The 1905",
+    "title": "Ed Bennett Album Release Show",
     "date": "2027-02-07",
-    "url": "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Jess Williamson",
+    "date": "2027-02-10",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Richard Thompson & Band",
+    "date": "2027-02-10",
+    "url": "https://revolutionhall.com/",
     "time": ""
   },
   {
     "venue": "The 1905",
-    "title": "Ed Bennett Album Release Show",
-    "date": "2027-02-07",
+    "title": "Leon Cotter Quartet",
+    "date": "2027-02-10",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
