@@ -1,27 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "date": "2026-12-28",
-    "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANT\u00c9 MANALO",
-    "date": "2026-12-28",
-    "url": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",
-    "date": "2026-12-28",
-    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "Bridgetown Trivia on the Heated Patio!",
     "date": "2026-12-29",
     "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn",
@@ -361,6 +340,13 @@
     "title": "Noah Simpson Quartet",
     "date": "2027-01-07",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Line Dancing Lessons with Kat",
+    "date": "2027-01-07",
+    "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/",
     "time": ""
   },
   {
@@ -1078,6 +1064,13 @@
     "time": ""
   },
   {
+    "venue": "Show Bar",
+    "title": "The Low Bar Chorale",
+    "date": "2027-02-02",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
     "venue": "Aladdin Theater",
     "title": "Falco & Book Play Jerry Garcia",
     "date": "2027-02-03",
@@ -1242,6 +1235,27 @@
     "venue": "The 1905",
     "title": "Sarah Clarke \"Here Comes The Sun\" - The Music of The Beattles",
     "date": "2027-02-11",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Los Lobos",
+    "date": "2027-02-12",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Aaron Chen",
+    "date": "2027-02-12",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Ms Vee and a Badass Band",
+    "date": "2027-02-12",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
