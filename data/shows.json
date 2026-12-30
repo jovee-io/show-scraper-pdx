@@ -1,34 +1,6 @@
 [
   {
     "venue": "Alberta Street Pub",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "date": "2026-12-29",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "JASON TATE & THE SURLY UNCLES",
-    "date": "2026-12-29",
-    "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "CLOSED FOR THE HOLIDAYS",
-    "date": "2026-12-29",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-    "date": "2026-12-29",
-    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
     "date": "2026-12-30",
     "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
@@ -39,13 +11,6 @@
     "title": "Hear You Loud & Queer Holiday Comedy Show",
     "date": "2026-12-30",
     "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "CLOSED FOR THE HOLIDAYS",
-    "date": "2026-12-30",
-    "url": "https://www.the1905jazz.club/",
     "time": ""
   },
   {
@@ -92,7 +57,7 @@
   },
   {
     "venue": "Revolution Hall",
-    "title": "SOLD OUT: The Disco Biscuits NYE",
+    "title": "The Disco Biscuits NYE",
     "date": "2026-12-31",
     "url": "https://revolutionhall.com/",
     "time": ""
@@ -169,9 +134,9 @@
   },
   {
     "venue": "Crystal Ballroom",
-    "title": "2nd Annual Dry January Fest",
+    "title": "NA Beverage Fest",
     "date": "2027-01-02",
-    "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+    "url": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
     "time": ""
   },
   {
@@ -273,13 +238,6 @@
     "time": ""
   },
   {
-    "venue": "Crystal Ballroom",
-    "title": "Ninajirachi",
-    "date": "2027-01-05",
-    "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-    "time": ""
-  },
-  {
     "venue": "The Showdown",
     "title": "Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie",
     "date": "2027-01-05",
@@ -372,9 +330,16 @@
   },
   {
     "venue": "The 1905",
-    "title": "Cory Limuaco and Friends",
+    "title": "Cory Limuaco & Friends Featuring Alley-Oop",
     "date": "2027-01-08",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Rose Gerber and The Lowtimers",
+    "date": "2027-01-08",
+    "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
     "time": ""
   },
   {
@@ -1246,6 +1211,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "Abbie Gamboa",
+    "date": "2027-02-12",
+    "url": "https://www.crystalballroompdx.com/events/280339-abbie-gamboa/",
+    "time": ""
+  },
+  {
     "venue": "Revolution Hall",
     "title": "Aaron Chen",
     "date": "2027-02-12",
@@ -1256,6 +1228,27 @@
     "venue": "The 1905",
     "title": "Ms Vee and a Badass Band",
     "date": "2027-02-12",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Los Lobos",
+    "date": "2027-02-13",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Frankie Qui\u00f1ones - Good Vibes Only Tour",
+    "date": "2027-02-13",
+    "url": "https://revolutionhall.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Nick Rolfe & Co",
+    "date": "2027-02-13",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
