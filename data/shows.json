@@ -1,26 +1,5 @@
 [
   {
-    "venue": "Alberta Street Pub",
-    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
-    "date": "2026-12-30",
-    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "Hear You Loud & Queer Holiday Comedy Show",
-    "date": "2026-12-30",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Whiskey Wednesday with Beginner\u2019s Waltz Lessons and Brooklyn Del and the Revelators and Special Guests",
-    "date": "2026-12-30",
-    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
-    "time": ""
-  },
-  {
     "venue": "Aladdin Theater",
     "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
     "date": "2026-12-31",
@@ -50,14 +29,14 @@
   },
   {
     "venue": "Polaris Hall",
-    "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
+    "title": "SOLD OUT: New Year's Eve with DJ Anjali and The Incredible Kid",
     "date": "2026-12-31",
     "url": "https://polarishall.com/",
     "time": ""
   },
   {
     "venue": "Revolution Hall",
-    "title": "The Disco Biscuits NYE",
+    "title": "SOLD OUT: The Disco Biscuits NYE",
     "date": "2026-12-31",
     "url": "https://revolutionhall.com/",
     "time": ""
@@ -382,6 +361,13 @@
     "title": "Sabroso",
     "date": "2027-01-09",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Shannon McNally",
+    "date": "2027-01-09",
+    "url": "https://www.showdownpdx.com/tm-event/shannon-mcnally/",
     "time": ""
   },
   {
@@ -1249,6 +1235,20 @@
     "venue": "The 1905",
     "title": "Nick Rolfe & Co",
     "date": "2027-02-13",
+    "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Aladdin Theater",
+    "title": "Colin Mochrie & Friends Valentine's Day Show",
+    "date": "2027-02-14",
+    "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "The 1905",
+    "title": "Ronnie Wright - Receive Love This Valentines Day",
+    "date": "2027-02-14",
     "url": "https://www.the1905jazz.club/",
     "time": ""
   }
