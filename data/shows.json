@@ -1,68 +1,5 @@
 [
   {
-    "venue": "Aladdin Theater",
-    "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
-    "date": "2026-12-31",
-    "url": "https://aladdin-theater.com/",
-    "time": ""
-  },
-  {
-    "venue": "Alberta Street Pub",
-    "title": "SUITS, SIPS & SLOW JAMS",
-    "date": "2026-12-31",
-    "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
-    "time": ""
-  },
-  {
-    "venue": "Crystal Ballroom",
-    "title": "2000s New Year's Eve Y2K Ball",
-    "date": "2026-12-31",
-    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-    "time": ""
-  },
-  {
-    "venue": "Mississippi Studios",
-    "title": "The Macks",
-    "date": "2026-12-31",
-    "url": "https://mississippistudios.com/",
-    "time": ""
-  },
-  {
-    "venue": "Polaris Hall",
-    "title": "SOLD OUT: New Year's Eve with DJ Anjali and The Incredible Kid",
-    "date": "2026-12-31",
-    "url": "https://polarishall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Revolution Hall",
-    "title": "SOLD OUT: The Disco Biscuits NYE",
-    "date": "2026-12-31",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "Show Bar",
-    "title": "NONBINARY GIRLFRIEND",
-    "date": "2026-12-31",
-    "url": "https://revolutionhall.com/",
-    "time": ""
-  },
-  {
-    "venue": "The 1905",
-    "title": "HAPPY NEW YEAR FROM THE 1905",
-    "date": "2026-12-31",
-    "url": "https://www.the1905jazz.club/",
-    "time": ""
-  },
-  {
-    "venue": "The Showdown",
-    "title": "Tropical Latin Goth Club NYE Pari",
-    "date": "2026-12-31",
-    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
-    "time": ""
-  },
-  {
     "venue": "Alberta Street Pub",
     "title": "R.O.T.R. Presents R.O.T.R. All Stars",
     "date": "2027-01-01",
@@ -389,6 +326,13 @@
     "title": "Sarah Clarke \"Between The Bars \" - The Music of Elliott Smith",
     "date": "2027-01-10",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "The Showdown",
+    "title": "Casual Eddie",
+    "date": "2027-01-10",
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-12/",
     "time": ""
   },
   {
@@ -1015,6 +959,13 @@
     "time": ""
   },
   {
+    "venue": "Crystal Ballroom",
+    "title": "100% Green Crab x Fisher Poets",
+    "date": "2027-02-02",
+    "url": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+    "time": ""
+  },
+  {
     "venue": "Show Bar",
     "title": "The Low Bar Chorale",
     "date": "2027-02-02",
@@ -1026,6 +977,20 @@
     "title": "Falco & Book Play Jerry Garcia",
     "date": "2027-02-03",
     "url": "https://aladdin-theater.com/",
+    "time": ""
+  },
+  {
+    "venue": "Mississippi Studios",
+    "title": "Elephant Stone",
+    "date": "2027-02-03",
+    "url": "https://mississippistudios.com/",
+    "time": ""
+  },
+  {
+    "venue": "Polaris Hall",
+    "title": "galdive & rum.gold - A Friend Tour",
+    "date": "2027-02-03",
+    "url": "https://polarishall.com/",
     "time": ""
   },
   {
@@ -1250,6 +1215,13 @@
     "title": "Ronnie Wright - Receive Love This Valentines Day",
     "date": "2027-02-14",
     "url": "https://www.the1905jazz.club/",
+    "time": ""
+  },
+  {
+    "venue": "Revolution Hall",
+    "title": "Andrea Gibson\u2019s Love Letter from the Afterlife",
+    "date": "2027-02-15",
+    "url": "https://revolutionhall.com/",
     "time": ""
   }
 ]
